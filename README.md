@@ -10,3 +10,8 @@ https://product-2-2.netlify.app
 - Rewrite the build step so the reported count matches the count actually performed.
 - Pin the date formatting so the ordering holds across runs.
 - Guard the error message so a truncated input is rejected rather than silently accepted.
+
+### 2022-09-12
+- Land the environment variable so the error survives the round trip instead of being flattened.
+- Tighten the date formatting so the same input no longer produces two different results.
+- Pin the input validation so the narrow case stops going through the wide path.
