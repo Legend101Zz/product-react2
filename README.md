@@ -15,3 +15,6 @@ https://product-2-2.netlify.app
 - Land the environment variable so the error survives the round trip instead of being flattened.
 - Tighten the date formatting so the same input no longer produces two different results.
 - Pin the input validation so the narrow case stops going through the wide path.
+
+### 2022-10-16
+- Harden the error message so a failure names the thing that actually failed.
