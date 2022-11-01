@@ -18,3 +18,6 @@ https://product-2-2.netlify.app
 
 ### 2022-10-16
 - Harden the error message so a failure names the thing that actually failed.
+
+### 2022-11-01
+- Hoist the dependency version so the narrow case stops going through the wide path.
