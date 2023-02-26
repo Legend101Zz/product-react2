@@ -21,3 +21,6 @@ https://product-2-2.netlify.app
 
 ### 2022-11-01
 - Hoist the dependency version so the narrow case stops going through the wide path.
+
+### 2023-02-26
+- Instrument the retry ladder so the slow path is only taken when it is needed.
