@@ -24,3 +24,6 @@ https://product-2-2.netlify.app
 
 ### 2023-02-26
 - Instrument the retry ladder so the slow path is only taken when it is needed.
+
+### 2023-03-03
+- Extract the graceful shutdown so the two paths can no longer disagree.
