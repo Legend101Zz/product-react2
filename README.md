@@ -27,3 +27,8 @@ https://product-2-2.netlify.app
 
 ### 2023-03-03
 - Extract the graceful shutdown so the two paths can no longer disagree.
+
+### 2024-07-25
+- Refactor the file watcher so the message is written once and read by everyone.
+- Correct the null check so the slow path is only taken when it is needed.
+- Harden the environment variable so a failure names the thing that actually failed.
