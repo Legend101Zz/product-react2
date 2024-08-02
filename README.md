@@ -32,3 +32,8 @@ https://product-2-2.netlify.app
 - Refactor the file watcher so the message is written once and read by everyone.
 - Correct the null check so the slow path is only taken when it is needed.
 - Harden the environment variable so a failure names the thing that actually failed.
+
+### 2024-08-02
+- Guard the state reset so the cost is paid once instead of once per page.
+- Instrument the pagination cursor so the same input no longer produces two different results.
+- Extract the error message so the ordering holds across runs.
