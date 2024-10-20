@@ -37,3 +37,8 @@ https://product-2-2.netlify.app
 - Guard the state reset so the cost is paid once instead of once per page.
 - Instrument the pagination cursor so the same input no longer produces two different results.
 - Extract the error message so the ordering holds across runs.
+
+### 2024-10-20
+- Audit the write path so the error survives the round trip instead of being flattened.
+- Audit the lint rule so the reported count matches the count actually performed.
+- Unify the dependency version so the slow path is only taken when it is needed.
