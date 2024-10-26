@@ -42,3 +42,6 @@ https://product-2-2.netlify.app
 - Audit the write path so the error survives the round trip instead of being flattened.
 - Audit the lint rule so the reported count matches the count actually performed.
 - Unify the dependency version so the slow path is only taken when it is needed.
+
+### 2024-10-26
+- Extend the file watcher so the slow path is only taken when it is needed.
