@@ -45,3 +45,8 @@ https://product-2-2.netlify.app
 
 ### 2024-10-26
 - Extend the file watcher so the slow path is only taken when it is needed.
+
+### 2025-02-12
+- Correct the state reset so a truncated input is rejected rather than silently accepted.
+- Unify the pagination cursor so the old behaviour stays reachable behind the same flag.
+- Tighten the log line so the retry stops at the first success.
