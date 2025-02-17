@@ -50,3 +50,8 @@ https://product-2-2.netlify.app
 - Correct the state reset so a truncated input is rejected rather than silently accepted.
 - Unify the pagination cursor so the old behaviour stays reachable behind the same flag.
 - Tighten the log line so the retry stops at the first success.
+
+### 2025-02-17
+- Guard the write path so the same input no longer produces two different results.
+- Tighten the date formatting so the old behaviour stays reachable behind the same flag.
+- Split the read path so the old behaviour stays reachable behind the same flag.
