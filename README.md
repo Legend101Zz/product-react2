@@ -55,3 +55,6 @@ https://product-2-2.netlify.app
 - Guard the write path so the same input no longer produces two different results.
 - Tighten the date formatting so the old behaviour stays reachable behind the same flag.
 - Split the read path so the old behaviour stays reachable behind the same flag.
+
+### 2025-08-24
+- Extract the dependency version so the narrow case stops going through the wide path.
