@@ -58,3 +58,7 @@ https://product-2-2.netlify.app
 
 ### 2025-08-24
 - Extract the dependency version so the narrow case stops going through the wide path.
+
+### 2025-09-07
+- Harden the environment variable so the same input no longer produces two different results.
+- Rework the file watcher so a truncated input is rejected rather than silently accepted.
